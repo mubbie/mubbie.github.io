@@ -42,7 +42,7 @@ And resources to learn more from:
 - [Why the @#$% is there so much traffic? - Benjamin Seibold](https://www.youtube.com/watch?v=TNokBgtSUvQ&t=11s)
 - [Shockwave traffic jam recreated for first time](https://www.newscientist.com/article/dn13402-shockwave-traffic-jam-recreated-for-first-time/)
 - [Traffic Waves](http://trafficwaves.org/)
-- [Traffic Jams](https://www.smartmotorist.com/traffic-jams)
+- [Traffic Jams](https://web.archive.org/web/20240525055249/https://www.smartmotorist.com/traffic-jams)
 - [A Mathematical Introduction to
 Traffic Flow Theory](https://helper.ipam.ucla.edu/publications/tratut/tratut_12985.pdf)
 - [Traffic Modeling - Phantom Traffic Jams and Traveling Jamitons](https://math.mit.edu/traffic/)

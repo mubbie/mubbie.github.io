@@ -246,7 +246,7 @@ But enough about me—2025 promises to bring plenty of exciting things. Here’s
 
 - **Books**
 
-    - [Source Code](https://sites.prh.com/sourcecodebybillgates?ref=PRH00C389225AD2&aid=48303&linkid=PRH00C389225AD2) by **Bill Gates**: A personal account of Gates’ childhood, early passions, and the experiences that shaped him into a transformative leader.
+    - [Source Code](https://web.archive.org/web/20241207032624/https://sites.prh.com/sourcecodebybillgates?ref=PRH00C389225AD2&aid=48303&linkid=PRH00C389225AD2) by **Bill Gates**: A personal account of Gates’ childhood, early passions, and the experiences that shaped him into a transformative leader.
     - [Hope: The Autobiography](https://www.penguinrandomhouse.com/books/786139/hope-by-pope-francis/) by **Pope Francis**: Tracing the Pope’s journey from his roots in Italy to his profound impact on the world today.
     - [Changing My Mind](https://a.co/d/9mhQXja) by **Julian Barnes**: Exploring what it takes to change our minds, challenging assumptions and exploring the science and art behind such transformations.
     - [Dream Count: A Novel](https://a.co/d/9GUnbzi) by **Chimamanda Ngozi Adichie**: A compelling story about four women navigating love, longing, and pain. Adichie’s storytelling mastery makes this a highly anticipated read.
