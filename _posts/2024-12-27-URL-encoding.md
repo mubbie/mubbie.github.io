@@ -65,7 +65,7 @@ Here's the breakdown:
 </p>
 
 <p align="center">
-  <em> Image Source: <a href="https://www.home.cern/science/computing/birth-web">CERN</a>
+  <em> Image Source: <a href="https://web.archive.org/web/20241228124335/https://home.cern/science/computing/birth-web">CERN</a>
   </em>
 </p>
 
@@ -185,7 +185,7 @@ While I have cited a handful of sources in this blog post, below are some other 
 - [Punycode: A Bootstring encoding of Unicode
        for Internationalized Domain Names in Applications (IDNA)](https://datatracker.ietf.org/doc/html/rfc3492)
 - [What Happens When You Enter a URL In Your Browser of Choice](https://thehistoryoftheweb.com/history-of-the-url/)
-- [The birth of the Web](https://www.home.cern/science/computing/birth-web)
+- [The birth of the Web](https://web.archive.org/web/20241228124335/https://home.cern/science/computing/birth-web)
 - [Uniform Resource Identifier (URI): Generic Syntax](https://datatracker.ietf.org/doc/html/rfc3986)
 - [URL Encoding and what characters are valid in a URI](https://docs.mapp.com/docs/url-encoding-and-what-characters-are-valid-in-a-uri)
 - [The Blessing of Unicode](https://logosconcarne.com/2021/11/15/the-blessing-of-unicode/)

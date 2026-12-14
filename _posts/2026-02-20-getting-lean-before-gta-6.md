@@ -564,7 +564,7 @@ The goal isn't a number on the scale or a particular date. It's learning how to 
 ### Beginner Strength Programs
 - [r/Fitness Basic Beginner Routine](https://thefitness.wiki/routines/r-fitness-basic-beginner-routine/) — simple barbell program to build the habit
 - [5/3/1 for Beginners](https://thefitness.wiki/routines/5-3-1-for-beginners/) — Jim Wendler’s system adapted for novices
-- [GZCLP](https://thefitness.wiki/routines/gzcl-based-programs/) — flexible linear progression program
+- [GZCLP](https://thefitness.wiki/routines/gzclp/) — flexible linear progression program
 - [r/Fitness Recommended Routines](https://thefitness.wiki/routines/strength-training-muscle-building/) — curated list of programs for all levels
 - [Nerd Fitness: Strength Training 101](https://www.nerdfitness.com/blog/strength-training-101-where-do-i-start/) — approachable guide for absolute beginners
 
@@ -617,7 +617,7 @@ The goal isn't a number on the scale or a particular date. It's learning how to 
 
 ### Running
 - [The Run Experience](https://www.youtube.com/@therunexperience) — running form + plans + beginner guidance
-- [Nick Bare](https://www.youtube.com/@NickBare) — hybrid training (lifting + endurance), marathon prep, nutrition
+- [Nick Bare](https://www.youtube.com/@nickbarefitness) — hybrid training (lifting + endurance), marathon prep, nutrition
 
 ---
 
