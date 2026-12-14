@@ -1,0 +1,13 @@
+---
+# Only front matter, so Jekyll processes this file
+---
+
+// Minima's colors, darkened just enough for readable contrast (WCAG AA, 4.5:1) on its
+// off-white background: grey dates and captions were 3.8:1, blue links 4.2:1.
+$brand-color: #226bd0;
+$grey-color: #6e6e6e;
+// borders and rules keep the shades they had
+$grey-color-light: #e8e8e8;
+$grey-color-dark: #424242;
+
+@import "minima";
