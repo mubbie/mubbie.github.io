@@ -1,5 +1,6 @@
 title: "Mubbie's Notebook"
 author: "mubbie"
+url: "https://mubbie.github.io" # canonical links and the feed; GitHub Pages sets the same
 description: "Thoughts, Ideas, and Learnings" # This will show up in places like twitter, linkedin, etc, if you share your sites url as a post.
 
 # Email / Social media user names used by the minima theme:
@@ -33,9 +34,21 @@ titles_from_headings:
   strip_title: true
   collections: true
 
+# Repo files that aren't part of the site
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache
+
+# Posts carry no front matter, so their layout comes from here (GitHub Pages would
+# otherwise pick one with a plugin that a plain Jekyll build doesn't have)
 defaults:
   - scope:
       path: ""
-      type: post
+      type: posts
     values:
+      layout: post
       tags: Other
