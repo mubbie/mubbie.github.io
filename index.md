@@ -1,3 +1,7 @@
+---
+layout: home
+---
+
 My name is Mubarak Idoko. I go by *mubbie*.
 
 I live in Seattle, Washington, and I am an engineer at Microsoft. Before I leave this planet, I hope to build fascinating tools and technologies. My current approach is to become a Security Engineer, seasoned entrepreneur, and business leader.
