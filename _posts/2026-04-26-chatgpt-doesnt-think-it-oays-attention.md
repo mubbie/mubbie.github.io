@@ -1,3 +1,6 @@
+---
+math: true
+---
 # ChatGPT Doesn't Think. It Pays Attention.
 
 ###### A plain-English tour of Transformers, GPT, and LLMs (with just enough math)

@@ -9,20 +9,20 @@
     {%- include google-analytics.html -%}
   {%- endif -%}
 
-  <!-- highlight.js support -->
+  <!-- highlight.js support: deferred, so the page renders before the scripts run -->
   <link rel="stylesheet" href="/js/highlightjs/styles/github.css">
   <link rel="stylesheet" href="/js/highlightjs/styles/ssms.css" />
 
-  <script type="text/javascript" src="/js/highlightjs/highlight.min.js"></script>
-
-  <script type="text/javascript" src="/js/highlightjs/languages/plaintext.min.js"></script>
-  <script type="text/javascript" src="/js/highlightjs/languages/powershell.min.js"></script>
-  <script type="text/javascript" src="/js/highlightjs/languages/tsql.min.js"></script>
-
-  <script type="text/javascript"> hljs.highlightAll(); </script>
+  <script defer src="/js/highlightjs/highlight.min.js"></script>
+  <script defer src="/js/highlightjs/languages/plaintext.min.js"></script>
+  <script defer src="/js/highlightjs/languages/powershell.min.js"></script>
+  <script defer src="/js/highlightjs/languages/tsql.min.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', function () { hljs.highlightAll(); });</script>
   <!-- end highlight.js support -->
 
-  <!-- MathJax (LaTeX rendering) -->
+  {%- if page.math %}
+  <!-- MathJax (LaTeX rendering), only on posts with `math: true`: elsewhere a pair of
+       dollar signs, like the ones in a bcrypt hash, would be typeset as math -->
   <script>
     window.MathJax = {
       tex: {
@@ -32,6 +32,7 @@
       }
     };
   </script>
-  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js" integrity="sha384-AHAnt9ZhGeHIrydA1Kp1L7FN+2UosbF7RQg6C+9Is/a7kDpQ1684C2iH2VWil6r4" crossorigin="anonymous"></script>
   <!-- end MathJax -->
+  {%- endif %}
 </head>
