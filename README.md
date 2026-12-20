@@ -5,7 +5,8 @@ Ideas, thoughts, musings, and products of my precious lonely hours, moment of un
 ## Building locally
 
 GitHub Pages builds the site from `main` with the `github-pages` gem (Jekyll 3.10), and the
-Gemfile uses the same gem, so a local build matches the live site.
+Gemfile uses the same gem, so a local build matches the live site. That gem doesn't run on
+Ruby 4, so `.ruby-version` pins Ruby 3.4.
 
 ```sh
 bundle install
